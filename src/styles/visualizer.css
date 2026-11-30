@@ -1,9 +1,3 @@
-
-
-/* ========================================
-   ECHOPULSE - VISUALIZER
-======================================== */
-
 .visualizer-stage {
   position: relative;
   width: 100%;
@@ -36,7 +30,6 @@
 }
 
 /* Barra superior */
-
 .visualizer-toolbar {
   position: absolute;
   top: 15px;
@@ -58,7 +51,6 @@
 }
 
 /* Selector de modos */
-
 .visualizer-modes {
   display: flex;
   gap: 6px;
@@ -110,7 +102,6 @@
 }
 
 /* Barra inferior */
-
 .visualizer-footer {
   position: absolute;
   bottom: 12px;
@@ -126,8 +117,6 @@
 
   pointer-events: none;
 }
-
-/* Responsive */
 
 @media (max-width: 600px) {
   .visualizer-stage {
@@ -178,10 +167,6 @@
     font-size: 9px;
   }
 }
-
-/* ========================================
-   ECHOPULSE - SIX VISUALIZER MODES
-======================================== */
 
 .visualizer-modes {
   flex-wrap: wrap;

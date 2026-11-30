@@ -820,8 +820,6 @@ function drawAurora(ctx, width, height, colors, energy, elapsed, strands) {
 }
 
 function drawSmokeFlow(ctx, width, height, data, elapsed, getAverage, colors) {
-  // Volumetric chimney-like smoke: a broad, continuous cloud with soft edges.
-  // The number of paths is deliberately small to keep 30 FPS performance on tablets.
   const time = elapsed * 0.00016;
   const bass = getAverage(data, 1, Math.max(2, Math.floor(data.length * 0.12)));
   const mid = getAverage(data, Math.floor(data.length * 0.12), Math.floor(data.length * 0.42));
@@ -841,8 +839,6 @@ function drawSmokeFlow(ctx, width, height, data, elapsed, getAverage, colors) {
   ctx.lineJoin = 'round';
   ctx.lineCap = 'round';
 
-  // Main continuous smoke body. The changing silhouette makes it billow instead
-  // of looking like a thin glowing strand.
   const drift1 = Math.sin(time * 0.9) * width * 0.075;
   const drift2 = Math.sin(time * 0.57 + 1.8) * width * 0.09;
   const drift3 = Math.cos(time * 0.43 + 0.7) * width * 0.065;
@@ -890,7 +886,7 @@ function drawSmokeFlow(ctx, width, height, data, elapsed, getAverage, colors) {
   ctx.globalAlpha = 0.88;
   ctx.fill(body);
 
-  // Broad color wash over the entire smoke volume, not just its centerline.
+
   ctx.save();
   ctx.clip(body);
   const colorWash = ctx.createLinearGradient(
@@ -905,7 +901,6 @@ function drawSmokeFlow(ctx, width, height, data, elapsed, getAverage, colors) {
   ctx.fillStyle = colorWash;
   ctx.fillRect(center - width * 0.32, top, width * 0.64, plumeHeight);
 
-  // Soft internal billows add volume without expensive blur filters.
   const billows = [
     { x: -0.075, y: 0.25, w: 0.22, h: 0.19, phase: 0.2 },
     { x: 0.065, y: 0.48, w: 0.25, h: 0.20, phase: 1.7 },
@@ -928,7 +923,7 @@ function drawSmokeFlow(ctx, width, height, data, elapsed, getAverage, colors) {
   });
   ctx.restore();
 
-  // A few wide, faint wisps break up the edge and make the plume feel alive.
+
   ctx.globalAlpha = 0.20 + bass * 0.06;
   ctx.strokeStyle = 'rgba(238,243,250,0.65)';
   ctx.lineWidth = Math.max(8, width * 0.035 * pulse);

@@ -40,8 +40,6 @@ function AudiusExplorer({ language = 'es', onPlayTrack }) {
     const controller = new AbortController();
     loadTrending(controller.signal);
     return () => controller.abort();
-    // Initial discovery request; language only changes presentation.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   const handleSearch = async (event) => {

@@ -72,10 +72,7 @@ function Intro({ onComplete }) {
       return t * t * (3 - 2 * t);
     };
 
-    // ========================================
     // CANVAS
-    // ========================================
-
     const resizeCanvas = () => {
       const dpr = Math.min(
         window.devicePixelRatio || 1,
@@ -96,10 +93,7 @@ function Intro({ onComplete }) {
       createParticles();
     };
 
-    // ========================================
     // GENERACIÓN DE LA NEBULOSA
-    // ========================================
-
     const createParticles = () => {
       const amount = Math.min(
         5200,
@@ -169,10 +163,7 @@ function Intro({ onComplete }) {
       );
     };
 
-    // ========================================
     // DIBUJO DE PARTÍCULAS
-    // ========================================
-
     const drawParticle = (particle, progress, elapsed) => {
       const center = width / 2;
 
@@ -221,7 +212,6 @@ function Intro({ onComplete }) {
       const fade =
         1 - Math.pow(fadeProgress, 1.35);
 
-      // Brillo orgánico.
       const twinkle =
         0.85 +
         Math.sin(
@@ -229,8 +219,6 @@ function Intro({ onComplete }) {
           particle.phase
         ) * 0.15;
 
-      // Protección visual detrás del nombre.
-      // Las partículas siguen presentes, pero con menos intensidad.
       const normalizedX =
         (x - center) / (width * 0.28);
 
@@ -316,10 +304,7 @@ function Intro({ onComplete }) {
       }
     };
 
-    // ========================================
     // ANIMACIÓN PRINCIPAL
-    // ========================================
-
     const animate = (timestamp) => {
       if (startTime === null) {
         startTime = timestamp;
@@ -375,10 +360,7 @@ function Intro({ onComplete }) {
         requestAnimationFrame(animate);
     };
 
-    // ========================================
     // INICIALIZACIÓN
-    // ========================================
-
     resizeCanvas();
 
     const reducedMotion = window.matchMedia(
@@ -399,10 +381,7 @@ function Intro({ onComplete }) {
 
     window.addEventListener('resize', resizeCanvas);
 
-    // ========================================
     // LIMPIEZA
-    // ========================================
-
     return () => {
       cancelAnimationFrame(animationFrame);
 

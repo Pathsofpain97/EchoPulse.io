@@ -1,11 +1,6 @@
 /* =========================================
-   ECHOPULSE - FULLSCREEN EXPERIENCE
-========================================= */
-
-/* =========================================
    CONTENEDOR DE PANTALLA COMPLETA
 ========================================= */
-
 .player-layout:fullscreen {
   position: relative;
 
@@ -30,10 +25,6 @@
 .player-layout:fullscreen .fullscreen-experience {
   display: flex;
 }
-
-/* =========================================
-   EXPERIENCIA PRINCIPAL
-========================================= */
 
 .fullscreen-experience {
   position: absolute;
@@ -72,10 +63,6 @@
 .fullscreen-experience * {
   box-sizing: border-box;
 }
-
-/* =========================================
-   BARRA SUPERIOR
-========================================= */
 
 .fullscreen-topbar {
   position: absolute;
@@ -140,10 +127,6 @@
   box-shadow: 0 0 15px rgba(53, 231, 242, 0.12);
 }
 
-/* =========================================
-   ZONA PRINCIPAL
-========================================= */
-
 .fullscreen-main {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(210px, 245px);
@@ -160,8 +143,6 @@
   transition:
     padding 0.4s ease;
 }
-
-/* Cuando aparecen los controles, reservamos espacio abajo */
 
 .fullscreen-experience.controls-visible .fullscreen-main {
   padding-bottom: 215px;
@@ -283,10 +264,6 @@
 
   padding-top: 12px;
 }
-
-/* =========================================
-   PANEL NOW PLAYING
-========================================= */
 
 .fullscreen-now-playing {
   display: flex;
@@ -434,10 +411,6 @@
   transform: translateY(0);
 }
 
-/* =========================================
-   REPRODUCCIÓN
-========================================= */
-
 .fullscreen-playback {
   display: flex;
   flex-direction: column;
@@ -533,10 +506,6 @@
   color: var(--color-muted);
 }
 
-/* =========================================
-   ECUALIZADOR COMPACTO
-========================================= */
-
 .fullscreen-equalizer {
   width: 100%;
   min-width: 0;
@@ -626,10 +595,6 @@
   display: none;
 }
 
-/* =========================================
-   INDICACIÓN DE SALIDA
-========================================= */
-
 .fullscreen-hint {
   position: absolute;
   top: 78px;
@@ -679,10 +644,6 @@
   pointer-events: none;
 }
 
-/* =========================================
-   RESPONSIVE - PANTALLAS MEDIANAS
-========================================= */
-
 @media (max-width: 1000px) {
   .fullscreen-main {
     grid-template-columns: minmax(0, 1fr) 200px;
@@ -707,10 +668,6 @@
     padding: 8px;
   }
 }
-
-/* =========================================
-   RESPONSIVE - TABLETS Y MÓVILES
-========================================= */
 
 @media (max-width: 700px) {
   .fullscreen-experience {
@@ -847,10 +804,6 @@
   }
 }
 
-/* =========================================
-   RESPONSIVE - MÓVILES PEQUEÑOS
-========================================= */
-
 @media (max-width: 400px) {
   .fullscreen-brand {
     font-size: 14px;
@@ -892,10 +845,6 @@
     font-size: 8px;
   }
 }
-
-/* =========================================
-   ACCESIBILIDAD
-========================================= */
 
 @media (prefers-reduced-motion: reduce) {
   .fullscreen-experience *,
@@ -1148,23 +1097,16 @@
   min-height: 160px;
 }
 
-/* Cuando se abre la biblioteca, el Now Playing deja de competir
-   por el espacio: el panel lateral toma su lugar visual. */
-
 .fullscreen-experience.library-open .fullscreen-now-playing {
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.2s ease;
 }
 
-/* Asegurar que el panel permanezca interactivo. */
-
 .fullscreen-experience.library-open .fullscreen-library-panel,
 .fullscreen-experience.library-open .fullscreen-topbar {
   pointer-events: auto;
 }
-
-/* Responsive */
 
 @media (max-width: 700px) {
   .fullscreen-topbar-actions {
@@ -1220,14 +1162,6 @@
   }
 }
 
-
-/* =========================================
-   ECHOPULSE - RESPONSIVE FULLSCREEN
-   MOBILE PORTRAIT AND LANDSCAPE
-========================================= */
-
-/* Altura real disponible y límites de contenido */
-
 .player-layout:fullscreen {
   width: 100%;
   height: 100%;
@@ -1241,10 +1175,6 @@
   min-width: 0;
   overflow: hidden;
 }
-
-/* =========================================
-   TABLETS Y MÓVILES
-========================================= */
 
 @media (max-width: 700px) {
   .fullscreen-experience {
@@ -1300,8 +1230,6 @@
     height: 34px;
   }
 
-  /* Zona central: visualizador arriba y canción debajo */
-
   .fullscreen-main {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
@@ -1318,11 +1246,6 @@
   }
 
   .fullscreen-experience.controls-visible .fullscreen-main {
-    /*
-      Ya no reservamos 42vh.
-      Los controles flotantes no deben quitarle
-      artificialmente espacio al visualizador.
-    */
     padding-bottom: 0;
   }
 
@@ -1369,7 +1292,6 @@
   }
 
   /* Canción actual */
-
   .fullscreen-now-playing {
     display: grid;
     grid-template-columns: 38px minmax(0, 1fr);
@@ -1427,7 +1349,6 @@
   }
 
   /* Controles flotantes */
-
   .fullscreen-controls {
     position: absolute;
 
@@ -1480,8 +1401,6 @@
     margin-left: 3px;
   }
 
-  /* Ecualizador compacto */
-
   .fullscreen-equalizer {
     max-height: 125px;
     overflow-y: auto;
@@ -1508,8 +1427,6 @@
   .fullscreen-equalizer .equalizer-band-info p {
     display: none;
   }
-
-  /* Biblioteca */
 
   .fullscreen-library-panel {
     position: absolute;
@@ -1545,10 +1462,6 @@
     font-size: 9px;
   }
 }
-
-/* =========================================
-   MÓVILES MUY PEQUEÑOS
-========================================= */
 
 @media (max-width: 400px) {
   .fullscreen-experience {
@@ -1628,10 +1541,6 @@
     padding: 10px;
   }
 }
-
-/* =========================================
-   MÓVILES EN HORIZONTAL
-========================================= */
 
 @media (max-width: 900px) and (orientation: landscape) {
   .fullscreen-experience {
@@ -1827,10 +1736,6 @@
   }
 }
 
-/* =========================================
-   PANTALLAS CON POCA ALTURA
-========================================= */
-
 @media (max-height: 500px) and (orientation: landscape) {
   .fullscreen-main {
     padding-top: 35px;
@@ -1858,10 +1763,6 @@
   }
 }
 
-/* =========================================
-   ACCESIBILIDAD
-========================================= */
-
 @media (prefers-reduced-motion: reduce) {
   .fullscreen-experience *,
   .fullscreen-experience *::before,
@@ -1870,14 +1771,6 @@
     transition-duration: 0.01ms !important;
   }
 }
-
-
-
-/* =========================================================
-   FULLSCREEN REFINEMENT - OCULTACION Y EXPANSION SUAVE
-   La experiencia visual gana protagonismo cuando los controles
-   desaparecen y recupera su distribucion al mover el puntero.
-========================================================= */
 
 .fullscreen-main {
   transition:
@@ -1997,14 +1890,7 @@
   }
 }
 
-/* =========================================================
-   ECHOPULSE - MOBILE FULLSCREEN CLEAN LAYOUT
-   Mantiene la experiencia de escritorio y libera espacio
-   en teléfonos para el visualizador y los controles.
-========================================================= */
 @media (max-width: 700px) {
-  /* En celular el idioma se conserva desde el modo normal;
-     la barra fullscreen queda dedicada a marca y salida. */
   .fullscreen-topbar-actions .language-control,
   .fullscreen-topbar-actions .language-selector,
   .fullscreen-topbar-actions .fullscreen-library-toggle {
@@ -2136,8 +2022,6 @@
   }
 }
 
-/* En teléfonos apaisados también usamos la composición apilada:
-   evita una columna lateral demasiado estrecha. */
 @media (min-width: 701px) and (max-width: 900px) and (orientation: landscape) {
   .fullscreen-topbar-actions .language-control,
   .fullscreen-topbar-actions .language-selector,
@@ -2219,17 +2103,6 @@
   }
   .fullscreen-equalizer { max-height: 82px; }
 }
-
-/* =========================================================
-   ECHOPULSE - CELULAR APAISADO EN PANTALLA COMPLETA
-
-/* =========================================================
-   ECHOPULSE - PANTALLA COMPLETA EN CELULAR HORIZONTAL
-   Mantiene la misma arquitectura y estética de escritorio:
-   - Visualizador + selector de modos a la izquierda
-   - Reproduciendo ahora a la derecha
-   - Barra inferior con Reproducción (izq) + Ecualizador (der)
-========================================================= */
 
 @media (min-width: 951px) {
   .fullscreen-topbar-actions .language-control {
@@ -2609,7 +2482,6 @@
     height: 14px;
   }
 
-  /* Ecualizador: igual que en desktop (scroll interno suave y sin aplastarse) */
   .fullscreen-equalizer {
     width: 100%;
     height: 82px;
@@ -2781,11 +2653,6 @@
   }
 }
 
-
-/* =========================================================
-   ESCRITORIO (min-width: 951px): LEGIBILIDAD Y ESTÉTICA
-   No altera reglas de celular vertical ni apaisado.
-========================================================= */
 @media (min-width: 951px) {
   .fullscreen-brand {
     font-size: 20px;
@@ -2837,22 +2704,11 @@
   }
 }
 
-
-
-/* =========================================================
-   CORRECCION DEL ECUALIZADOR EN PANTALLA COMPLETA DE ESCRITORIO
-   Conserva el panel compartido original y la legibilidad existente.
-   No afecta anchos <= 950px ni el modo movil horizontal.
-========================================================= */
 @media (min-width: 951px) and (min-height: 650px) {
-  /* Reserva el alto real del panel inferior (reproducción + ecualizador)
-     para que no tape la tarjeta de modos de visualización. */
   .fullscreen-experience.controls-visible .fullscreen-main {
     padding-bottom: clamp(340px, calc(40vh - 10px), 400px) !important;
   }
 
-  /* La tarjeta de modos conserva su espacio y no se comprime detrás
-     del panel flotante cuando el ecualizador necesita más altura. */
   .fullscreen-visualizer {
     min-height: 0;
   }
@@ -2863,7 +2719,6 @@
     overflow: visible;
   }
 
-  /* El ecualizador debe crecer con su contenido, no convertirse en un scroll. */
   .fullscreen-controls {
     align-items: center;
   }
@@ -2904,8 +2759,6 @@
     padding: 6px 5px;
   }
 
-  /* Cada banda reserva altura física para el slider rotado.
-     Esto evita que la barra invada el valor o la frecuencia. */
   .fullscreen-equalizer .equalizer-sliders {
     display: grid;
     grid-template-columns: repeat(5, minmax(0, 1fr));

@@ -1,17 +1,8 @@
-
-/* ========================================
-   ECHOPULSE - GLOBAL STYLES
-======================================== */
-
-/* Reset general */
-
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
-
-/* Identidad visual */
 
 :root {
   font-family: Arial, sans-serif;
@@ -19,7 +10,6 @@
   background: #080b18;
 
   /* Colores principales */
-
   --color-bg: #080b18;
   --color-surface: rgba(17, 20, 42, 0.88);
   --color-surface-light: rgba(30, 31, 62, 0.72);
@@ -30,30 +20,23 @@
   --color-violet: #995cff;
 
   /* Colores complementarios */
-
   --color-blue: #6575ff;
   --color-pink: #ff8acb;
 
   /* Textos */
-
   --color-text: #f4f4ff;
   --color-muted: #9299b8;
 
   /* Bordes y efectos */
-
   --color-border: rgba(126, 117, 255, 0.2);
   --color-border-hover: rgba(53, 231, 242, 0.35);
-
   --color-glow: rgba(53, 231, 242, 0.2);
   --color-violet-glow: rgba(153, 92, 255, 0.2);
 
   /* Transiciones */
-
   --transition-fast: 0.2s ease;
   --transition-normal: 0.3s ease;
 }
-
-/* Documento */
 
 html {
   min-width: 320px;
@@ -89,7 +72,6 @@ body {
 }
 
 /* Elementos generales */
-
 button {
   font: inherit;
   border: none;
@@ -103,7 +85,6 @@ input:focus-visible {
 }
 
 /* Contenedor general */
-
 .app {
   min-height: 100vh;
   padding: 35px;
@@ -112,7 +93,6 @@ input:focus-visible {
 /* ========================================
    ENCABEZADO GENERAL
 ======================================== */
-
 .header {
   max-width: 1100px;
   margin: 0 auto 35px;
@@ -144,7 +124,6 @@ input:focus-visible {
 /* ========================================
    PANELES GENERALES
 ======================================== */
-
 .player {
   max-width: 850px;
   margin: 0 auto;
@@ -164,7 +143,6 @@ input:focus-visible {
 /* ========================================
    VISUALIZADOR GENERAL
 ======================================== */
-
 .visualizer {
   min-height: 340px;
 
@@ -207,7 +185,6 @@ input:focus-visible {
 /* ========================================
    INFORMACIÓN DE CANCIÓN GENERAL
 ======================================== */
-
 .track-info {
   margin: 25px 0;
   text-align: center;
@@ -226,7 +203,6 @@ input:focus-visible {
 /* ========================================
    BARRAS GENERALES
 ======================================== */
-
 .progress {
   display: flex;
   align-items: center;
@@ -261,7 +237,6 @@ input:focus-visible {
 /* ========================================
    CONTROLES GENERALES
 ======================================== */
-
 .controls {
   display: flex;
   align-items: center;
@@ -311,7 +286,6 @@ input:focus-visible {
 /* ========================================
    VOLUMEN GENERAL
 ======================================== */
-
 .volume {
   display: flex;
   align-items: center;
@@ -325,10 +299,6 @@ input:focus-visible {
   flex: initial;
   width: 100px;
 }
-
-/* ========================================
-   RESPONSIVE
-======================================== */
 
 @media (max-width: 768px) {
   .app {
@@ -370,10 +340,6 @@ input:focus-visible {
     letter-spacing: 1.5px;
   }
 }
-
-/* ========================================
-   ACCESIBILIDAD
-======================================== */
 
 @media (prefers-reduced-motion: reduce) {
   *,

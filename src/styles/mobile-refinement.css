@@ -1,18 +1,10 @@
-
-/* =========================================================
-   ECHOPULSE - MOBILE REFINEMENT
-   Solo afecta pantallas pequeñas. Escritorio sin cambios.
-========================================================= */
-
 @media (max-width: 600px) {
-  /* El selector de modos ahora vive en una tarjeta independiente. */
   .visualizer-stage {
     height: 190px;
     min-height: 190px;
     overflow: hidden;
   }
 
-  /* Tarjeta independiente para pantalla completa. */
   .fullscreen-launch-row {
     display: flex;
     flex-direction: column;

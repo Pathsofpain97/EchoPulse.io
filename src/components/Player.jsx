@@ -53,8 +53,6 @@ async function extractMp3Artwork(file) {
   if (!/\.mp3$/i.test(file.name) || file.size < 20) return null;
 
   try {
-    // Las etiquetas ID3 están al comienzo del MP3. Limitamos la lectura para
-    // evitar cargar innecesariamente archivos de audio completos en memoria.
     const buffer = await file.slice(0, Math.min(file.size, 16 * 1024 * 1024)).arrayBuffer();
     const bytes = new Uint8Array(buffer);
     if (String.fromCharCode(...bytes.slice(0, 3)) !== 'ID3') return null;
@@ -65,7 +63,6 @@ async function extractMp3Artwork(file) {
     const tagEnd = Math.min(10 + readSynchsafeSize(bytes, 6), bytes.length);
     let offset = 10;
 
-    // Algunas etiquetas incluyen una cabecera extendida antes de los frames.
     if (version >= 3 && (bytes[5] & 0x40)) {
       const extendedSize = version === 4
         ? readSynchsafeSize(bytes, offset)
@@ -105,7 +102,6 @@ async function extractMp3Artwork(file) {
           cursor = mimeEnd + 1;
         }
 
-        // Tipo de imagen, seguido por la descripción terminada en cero.
         cursor += 1;
         cursor = findTextTerminator(bytes.subarray(0, frameEnd), cursor, encoding);
 
@@ -131,7 +127,6 @@ function Player({ language = 'es', onLanguageChange = () => {}, initialSection =
   const playerLayoutRef = useRef(null);
   const controlsTimeoutRef = useRef(null);
   const dragCounterRef = useRef(0);
-  // Conserva la energía y los colores efectivos entre el visualizador normal y fullscreen.
   const visualizerColorStateRef = useRef({
     energy: { low: 0, mid: 0, high: 0 },
     colors: null
@@ -153,7 +148,6 @@ function Player({ language = 'es', onLanguageChange = () => {}, initialSection =
 
   const [equalizerValues, setEqualizerValues] = useState([0, 0, 0, 0, 0]);
   const [equalizerPreset, setEqualizerPreset] = useState('Normal');
-  // Reloj compartido por los dos visualizadores: cambiar de vista no reinicia la transición cromática.
   const [colorTransitionStart, setColorTransitionStart] = useState(() => performance.now());
   const [visualizerMode, setVisualizerMode] = useState('classic');
 
@@ -171,8 +165,6 @@ function Player({ language = 'es', onLanguageChange = () => {}, initialSection =
   songsRef.current = songs;
 
   useEffect(() => {
-    // Un cambio real de perfil inicia una transición nueva desde el cian.
-    // Cambiar entre vista normal y fullscreen no modifica este estado.
     visualizerColorStateRef.current = {
       energy: { low: 0, mid: 0, high: 0 },
       colors: null

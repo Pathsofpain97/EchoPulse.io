@@ -1,8 +1,3 @@
-/* =========================================================
-   ECHOPULSE - CONTROLES EN TARJETAS INDEPENDIENTES
-   Los controles dejan de compartir espacio con el canvas.
-========================================================= */
-
 .visualizer-mode-card,
 .equalizer-presets-card {
   width: 100%;
@@ -113,8 +108,6 @@
   font-size: 10px;
 }
 
-/* El visualizador en pantalla completa conserva su propio lienzo;
-   la tarjeta de modos queda debajo, dentro de la misma columna. */
 .fullscreen-visualizer {
   flex-direction: column;
   align-items: stretch;
@@ -233,8 +226,6 @@
   }
 }
 
-/* iPad mini y tablets en vertical: sus 768px de ancho no entran
-   en los breakpoints habituales de teléfono, por eso se trata aparte. */
 @media (max-width: 850px) and (orientation: portrait) {
   .visualizer-mode-card .visualizer-modes {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -299,8 +290,6 @@
   }
 }
 
-
-/* Legibilidad de tarjetas en escritorio: se mantiene la estructura original. */
 @media (min-width: 951px) and (min-height: 650px) {
   .visualizer-mode-card .visualizer-modes button {
     font-size: 12px;

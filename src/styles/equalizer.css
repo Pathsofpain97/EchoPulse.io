@@ -1,9 +1,3 @@
-
-
-/* ========================================
-   ECHOPULSE - EQUALIZER
-======================================== */
-
 .equalizer-panel {
   --eq-accent: #35e7f2;
   --eq-secondary: #995cff;
@@ -89,10 +83,6 @@
   --eq-border: rgba(153, 92, 255, 0.32);
 }
 
-/* ========================================
-   ENCABEZADO
-======================================== */
-
 .equalizer-header {
   display: flex;
   align-items: center;
@@ -113,10 +103,6 @@
   font-size: 16px;
   color: var(--color-text);
 }
-
-/* ========================================
-   BOTÓN RESET
-======================================== */
 
 .equalizer-reset {
   display: flex;
@@ -201,10 +187,6 @@
   transform: translateY(-1px);
 }
 
-/* ========================================
-   SLIDERS
-======================================== */
-
 .equalizer-sliders {
   display: flex;
   justify-content: space-around;
@@ -264,8 +246,6 @@
   filter: brightness(1.3);
 }
 
-/* Chrome, Edge y Safari */
-
 .equalizer-band input::-webkit-slider-thumb {
   appearance: none;
   -webkit-appearance: none;
@@ -286,8 +266,6 @@
     box-shadow 0.3s ease;
 }
 
-/* Firefox */
-
 .equalizer-band input::-moz-range-thumb {
   width: 10px;
   height: 10px;
@@ -300,10 +278,6 @@
     0 0 8px var(--eq-accent),
     0 0 16px var(--eq-glow);
 }
-
-/* ========================================
-   INFORMACIÓN DE CADA BANDA
-======================================== */
 
 .equalizer-band-info {
   display: flex;
@@ -331,10 +305,6 @@
   line-height: 1.4;
   max-width: 110px;
 }
-
-/* ========================================
-   RESPONSIVE
-======================================== */
 
 @media (max-width: 600px) {
   .equalizer-panel {
@@ -393,10 +363,6 @@
     font-size: 10px;
   }
 }
-
-/* ========================================
-   ECHOPULSE - PALETAS COMPLETAS DEL EQ
-======================================== */
 
 /* ELECTRONIC - Azul eléctrico y violeta */
 .equalizer-panel[data-preset="Electronic"] {

@@ -1,8 +1,6 @@
-
 /* ========================================
    ECHOPULSE - INTRO PARTICLES
 ======================================== */
-
 .intro-screen {
   position: fixed;
   inset: 0;
@@ -31,10 +29,6 @@
   height: 100%;
 }
 
-/* ========================================
-   LOGO / NOMBRE CENTRAL
-======================================== */
-
 .intro-brand {
   position: absolute;
   z-index: 2;
@@ -50,9 +44,6 @@
 
   animation: introBrandReveal 3.5s ease forwards;
 }
-
-/* Resplandor oscuro y difuminado detrás del texto.
-   No crea una caja visible: solamente mejora el contraste. */
 
 .intro-brand::before {
   content: '';
@@ -137,7 +128,6 @@
 /* ========================================
    ANIMACIÓN DEL NOMBRE
 ======================================== */
-
 @keyframes introBrandReveal {
   0% {
     opacity: 0;
@@ -170,10 +160,6 @@
   }
 }
 
-/* ========================================
-   RESPONSIVE
-======================================== */
-
 @media (max-width: 600px) {
   .intro-brand h1 {
     font-size: clamp(42px, 11vw, 58px);
@@ -190,7 +176,6 @@
   }
 }
 
-/* Tipografía más visible sin modificar la duración ni la composición de la intro. */
 .intro-brand h1 {
   font-size: clamp(54px, 8.5vw, 96px);
   letter-spacing: 3.5px;

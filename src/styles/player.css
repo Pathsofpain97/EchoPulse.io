@@ -1,20 +1,10 @@
-
-/* ========================================
-   ECHOPULSE - PLAYER
-======================================== */
-
 /* Contenedor principal */
-
 .player-layout {
   width: 100%;
   max-width: 1100px;
   margin: 0 auto;
   padding: 35px 20px;
 }
-
-/* ========================================
-   ENCABEZADO
-======================================== */
 
 .player-header {
   display: flex;
@@ -65,7 +55,6 @@
 /* ========================================
    PANELES PRINCIPALES
 ======================================== */
-
 .music-player,
 .playlist-panel {
   background: var(--color-surface);
@@ -98,7 +87,6 @@
 /* ========================================
    VISUALIZADOR
 ======================================== */
-
 .visualizer-section {
   width: 100%;
 }
@@ -162,7 +150,6 @@
 }
 
 /* Botón de pantalla completa */
-
 .fullscreen-launch-row {
   display: flex;
   align-items: center;
@@ -216,7 +203,6 @@
 /* ========================================
    CANCIÓN ACTUAL
 ======================================== */
-
 .current-track {
   margin: 24px 0;
   text-align: center;
@@ -240,7 +226,6 @@
 /* ========================================
    BARRA DE PROGRESO
 ======================================== */
-
 .track-progress {
   display: flex;
   align-items: center;
@@ -261,7 +246,6 @@
 /* ========================================
    CONTROLES DE REPRODUCCIÓN
 ======================================== */
-
 .player-controls {
   display: flex;
   align-items: center;
@@ -331,7 +315,6 @@
 /* ========================================
    VOLUMEN
 ======================================== */
-
 .volume-control {
   display: flex;
   align-items: center;
@@ -348,7 +331,6 @@
 /* ========================================
    PLAYLIST
 ======================================== */
-
 .playlist-panel {
   margin-top: 25px;
   padding: 22px;
@@ -386,7 +368,6 @@
 /* ========================================
    BOTÓN AGREGAR MÚSICA
 ======================================== */
-
 .add-music-button {
   display: inline-flex;
   align-items: center;
@@ -426,7 +407,6 @@
 /* ========================================
    CONTENIDO DE PLAYLIST
 ======================================== */
-
 .playlist-content {
   margin-top: 18px;
 }
@@ -460,7 +440,6 @@
 /* ========================================
    CANCIONES
 ======================================== */
-
 .playlist-song {
   display: flex;
   align-items: center;
@@ -545,10 +524,6 @@
   color: #ff718f;
   background: rgba(255, 90, 130, 0.1);
 }
-
-/* ========================================
-   RESPONSIVE
-======================================== */
 
 @media (max-width: 768px) {
   .player-layout {
@@ -693,10 +668,6 @@
   }
 }
 
-/* ========================================
-   ACCESIBILIDAD
-======================================== */
-
 @media (prefers-reduced-motion: reduce) {
   .music-player,
   .visualizer-area,
@@ -713,7 +684,6 @@
 /* ========================================
    ECHOPULSE - EXPANDED MUSIC LIBRARY
 ======================================== */
-
 .shared-audio-input {
   display: none;
 }
@@ -854,7 +824,6 @@
 /* ========================================
    ECHOPULSE - GLOBAL PRESET COLOR SYSTEM
 ======================================== */
-
 .player-layout {
   --ui-accent: #35e7f2;
   --ui-secondary: #995cff;
@@ -965,7 +934,6 @@
 /* ========================================
    APLICACIÓN DE COLORES A LA INTERFAZ
 ======================================== */
-
 /* Visualizador */
 .visualizer-area {
   border-color: var(--ui-border);
@@ -1060,11 +1028,6 @@
     box-shadow 0.4s ease;
 }
 
-
-/* ========================================
-   ECHOPULSE - LIBRARY NOTIFICATIONS
-======================================== */
-
 .library-notice {
   display: flex;
   align-items: center;
@@ -1140,11 +1103,6 @@
   }
 }
 
-
-/* ========================================
-   ECHOPULSE - LANGUAGE SELECTOR REDESIGN
-======================================== */
-
 .player-header {
   display: flex;
   align-items: center;
@@ -1164,7 +1122,6 @@
 }
 
 /* Selector de idioma */
-
 .language-selector {
   display: inline-flex;
   align-items: center;
@@ -1251,10 +1208,6 @@
   user-select: none;
 }
 
-/* ========================================
-   RESPONSIVE - LANGUAGE SELECTOR
-======================================== */
-
 @media (max-width: 600px) {
   .player-header {
     gap: 10px;
@@ -1294,19 +1247,11 @@
   }
 }
 
-/* Accesibilidad */
-
 @media (prefers-reduced-motion: reduce) {
   .language-selector button {
     transition: none;
   }
 }
-
-
-/* ========================================
-   ECHOPULSE - RESPONSIVE REFINEMENT
-   MOBILE AND SMALL SCREENS
-======================================== */
 
 .player-layout,
 .player-layout * {
@@ -1546,7 +1491,6 @@
 }
 
 /* Evitar efectos hover problemáticos en dispositivos táctiles */
-
 @media (hover: none) {
   .music-player:hover {
     border-color: var(--color-border);
@@ -1560,10 +1504,6 @@
   }
 }
 
-
-/* ========================================
-   ECHOPULSE - SOURCE NAVIGATION
-======================================== */
 .source-navigation-guidance {
   margin: -13px 0 9px;
   color: #aeb8d4;
@@ -1691,9 +1631,6 @@
   .player-brand-logo { width: 46px; height: 46px; }
 }
 
-/* ========================================
-   ECHOPULSE BRAND LOCKUP
-======================================== */
 .player-brand {
   gap: 10px;
 }
@@ -1730,7 +1667,6 @@
   .player-brand h1 { font-size: 16px; letter-spacing: 0; }
 }
 
-
 /* Navegación de fuentes: cian para biblioteca local y violeta para Audius */
 .source-navigation .source-nav-local.active {
   color: #35e7f2;
@@ -1762,7 +1698,6 @@
   white-space: nowrap;
 }
 
-/* Portada actual y estado clásico de reproducción. */
 .current-track.has-current-song {
   display: flex;
   align-items: center;
@@ -1827,8 +1762,6 @@
   .local-drop-hint { font-size: 11px; }
 }
 
-
-/* Estado vacío independiente del diseño de canción con portada. */
 .current-track.current-track-empty {
   display: flex;
   flex-direction: column;
@@ -1903,7 +1836,6 @@
   .current-track.has-current-song .current-track-copy h2 { font-size: 13px; }
   .current-track.has-current-song .current-track-copy p { font-size: 10px; }
 }
-
 
 /* Texto de idioma centrado sobre ES / EN, con guía visual hacia abajo. */
 .language-control {
@@ -1991,8 +1923,6 @@
   text-align: center;
 }
 
-
-/* Alineación consistente del aviso de idioma en el reproductor normal. */
 .language-control {
   align-items: center;
   justify-content: center;
