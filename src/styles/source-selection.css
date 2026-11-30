@@ -289,17 +289,6 @@
 .source-selection-footnote {
   font-size: 13px;
 }
-@media (max-width: 620px) {
-  .source-selection-content h1 { font-size: clamp(29px, 7vw, 36px); }
-  .source-selection-description { font-size: 14px; }
-  .source-option-description { font-size: 13px; }
-  .source-selection-footnote { font-size: 12px; }
-  .source-selection-language-hint { font-size: 7px; letter-spacing: .65px; }
-}
-@media (max-width: 380px) {
-  .source-selection-content h1 { font-size: 29px; }
-}
-
 .source-selection-language-control {
   align-items: center;
   justify-content: center;

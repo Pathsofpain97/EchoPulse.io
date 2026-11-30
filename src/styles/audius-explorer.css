@@ -2,7 +2,7 @@
   --audius-accent: #b78aff;
   --audius-accent-soft: rgba(153, 92, 255, .14);
   width: min(100%, 1100px);
-  margin: 0 auto 34px;
+  margin: 18px auto 34px;
   padding: clamp(19px, 3vw, 30px);
   color: #f4f4ff;
   border: 1px solid rgba(183, 138, 255, .24);
@@ -72,8 +72,3 @@
   box-shadow: none;
 }
 
-
-/* Separación uniforme del catálogo respecto del bloque superior. */
-.audius-explorer {
-  margin-top: 18px;
-}

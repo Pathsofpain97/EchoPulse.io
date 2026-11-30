@@ -1344,10 +1344,6 @@
     font-size: 9px;
   }
 
-  .fullscreen-track-status {
-    display: none;
-  }
-
   /* Controles flotantes */
   .fullscreen-controls {
     position: absolute;
@@ -1422,10 +1418,6 @@
   .fullscreen-equalizer .equalizer-presets button {
     padding: 4px 6px;
     font-size: 9px;
-  }
-
-  .fullscreen-equalizer .equalizer-band-info p {
-    display: none;
   }
 
   .fullscreen-library-panel {

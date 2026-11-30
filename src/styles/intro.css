@@ -160,22 +160,6 @@
   }
 }
 
-@media (max-width: 600px) {
-  .intro-brand h1 {
-    font-size: clamp(42px, 11vw, 58px);
-    letter-spacing: 2px;
-  }
-
-  .intro-brand span {
-    font-size: 10px;
-    letter-spacing: 6px;
-  }
-
-  .intro-brand-line {
-    width: 60px;
-  }
-}
-
 .intro-brand h1 {
   font-size: clamp(54px, 8.5vw, 96px);
   letter-spacing: 3.5px;
@@ -187,6 +171,10 @@
 }
 
 @media (max-width: 600px) {
+  .intro-brand-line {
+    width: 60px;
+  }
+
   .intro-brand h1 {
     font-size: clamp(46px, 12vw, 64px);
     letter-spacing: 1.8px;

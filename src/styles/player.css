@@ -1840,6 +1840,7 @@
 /* Texto de idioma centrado sobre ES / EN, con guía visual hacia abajo. */
 .language-control {
   align-items: center;
+  justify-content: center;
   gap: 2px;
   text-align: center;
 }
@@ -1912,23 +1913,6 @@
   }
 }
 
-/* Centrado óptico del aviso de idioma sobre el selector ES / EN. */
-.language-control {
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-}
-
-.language-hint {
-  text-align: center;
-}
-
-.language-control {
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-}
-.language-hint,
 .language-selector {
   text-align: center;
 }
